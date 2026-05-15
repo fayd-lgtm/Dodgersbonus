@@ -1,0 +1,141 @@
+season,lineup_order,player_name,player_label,position,group,metric,value,value_label
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Plate Appearances,727,727
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Hits,172,172
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Batting Average,0.282,0.282
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Slugging Percentage,0.622,0.622
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,On-Base Percentage,0.392,0.392
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,OPS,1.014,1.014
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Bat Speed,75.8,75.8 mph
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Sweet Spot %,35.9,35.9%
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Barrel %,23.5,23.5%
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Hard-Hit %,58.7,58.7%
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Best Speed,106.126015352,106.1 mph
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Hyper Speed,98.277186118,98.3 mph
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Whiff %,33.4,33.4%
+2025,1,Shohei Ohtani,1. Shohei Ohtani,DH/P,Dodgers Lineup,Swing %,45,45%
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Plate Appearances,663,663
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Hits,152,152
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Batting Average,0.258,0.258
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Slugging Percentage,0.406,0.406
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,On-Base Percentage,0.326,0.326
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,OPS,0.732,0.732
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Bat Speed,69,69 mph
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Sweet Spot %,37.7,37.7%
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Barrel %,5.5,5.5%
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Hard-Hit %,35.8,35.8%
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Best Speed,98.069345714,98.1 mph
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Hyper Speed,93.262709925,93.3 mph
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Whiff %,15.3,15.3%
+2025,2,Mookie Betts,2. Mookie Betts,SS,Dodgers Lineup,Swing %,41.2,41.2%
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Plate Appearances,627,627
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Hits,164,164
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Batting Average,0.295,0.295
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Slugging Percentage,0.502,0.502
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,On-Base Percentage,0.367,0.367
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,OPS,0.869,0.869
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Bat Speed,69.9,69.9 mph
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Sweet Spot %,36.7,36.7%
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Barrel %,10.4,10.4%
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Hard-Hit %,45.7,45.7%
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Best Speed,100.776056343,100.8 mph
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Hyper Speed,94.869970093,94.9 mph
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Whiff %,27.3,27.3%
+2025,3,Freddie Freeman,3. Freddie Freeman,1B,Dodgers Lineup,Swing %,51.9,51.9%
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Plate Appearances,436,436
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Hits,107,107
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Batting Average,0.296,0.296
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Slugging Percentage,0.497,0.497
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,On-Base Percentage,0.404,0.404
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,OPS,0.901,0.901
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Bat Speed,69.8,69.8 mph
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Sweet Spot %,41.7,41.7%
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Barrel %,12.2,12.2%
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Hard-Hit %,47.1,47.1%
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Best Speed,101.332929281,101.3 mph
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Hyper Speed,95.105303022,95.1 mph
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Whiff %,22.2,22.2%
+2025,4,Will Smith,4. Will Smith,C,Dodgers Lineup,Swing %,38.8,38.8%
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Plate Appearances,546,546
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Hits,126,126
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Batting Average,0.247,0.247
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Slugging Percentage,0.454,0.454
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,On-Base Percentage,0.284,0.284
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,OPS,0.738,0.738
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Bat Speed,72.9,72.9 mph
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Sweet Spot %,34,34%
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Barrel %,11.5,11.5%
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Hard-Hit %,46.1,46.1%
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Best Speed,101.752887801,101.8 mph
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Hyper Speed,95.144195209,95.1 mph
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Whiff %,31.9,31.9%
+2025,5,Teoscar Hernández,5. Teoscar Hernández,RF,Dodgers Lineup,Swing %,50.4,50.4%
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Plate Appearances,388,388
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Hits,76,76
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Batting Average,0.243,0.243
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Slugging Percentage,0.47,0.470
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,On-Base Percentage,0.376,0.376
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,OPS,0.846,0.846
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Bat Speed,71.2,71.2 mph
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Sweet Spot %,37.4,37.4%
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Barrel %,13.6,13.6%
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Hard-Hit %,51.5,51.5%
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Best Speed,101.909755678,101.9 mph
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Hyper Speed,95.532473957,95.5 mph
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Whiff %,23.5,23.5%
+2025,6,Max Muncy,6. Max Muncy,3B,Dodgers Lineup,Swing %,42.4,42.4%
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Plate Appearances,256,256
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Hits,47,47
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Batting Average,0.203,0.203
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Slugging Percentage,0.366,0.366
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,On-Base Percentage,0.255,0.255
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,OPS,0.621,0.621
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Bat Speed,71.1,71.1 mph
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Sweet Spot %,32.9,32.9%
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Barrel %,9.5,9.5%
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Hard-Hit %,37.6,37.6%
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Best Speed,99.835463571,99.8 mph
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Hyper Speed,94.131469762,94.1 mph
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Whiff %,29,29%
+2025,7,Kiké Hernández,7. Kiké Hernández,LF/UTIL,Dodgers Lineup,Swing %,51.1,51.1%
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Plate Appearances,377,377
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Hits,78,78
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Batting Average,0.225,0.225
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Slugging Percentage,0.382,0.382
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,On-Base Percentage,0.274,0.274
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,OPS,0.656,0.656
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Bat Speed,70.2,70.2 mph
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Sweet Spot %,33.3,33.3%
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Barrel %,4.5,4.5%
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Hard-Hit %,39.9,39.9%
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Best Speed,99.368114861,99.4 mph
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Hyper Speed,93.911672648,93.9 mph
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Whiff %,19.8,19.8%
+2025,8,Tommy Edman,8. Tommy Edman,2B,Dodgers Lineup,Swing %,48,48%
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Plate Appearances,624,624
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Hits,158,158
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Batting Average,0.272,0.272
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Slugging Percentage,0.461,0.461
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,On-Base Percentage,0.313,0.313
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,OPS,0.774,0.774
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Bat Speed,72.6,72.6 mph
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Sweet Spot %,38.9,38.9%
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Barrel %,8.4,8.4%
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Hard-Hit %,37.2,37.2%
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Best Speed,99.313461778,99.3 mph
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Hyper Speed,93.746068218,93.7 mph
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Whiff %,21.5,21.5%
+2025,9,Andy Pages,9. Andy Pages,CF,Dodgers Lineup,Swing %,53.1,53.1%
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Plate Appearances,605.4965517241379,605
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Hits,139.72413793103448,140
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Batting Average,0.2584551724137931,0.258
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Slugging Percentage,0.43677241379310344,0.437
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,On-Base Percentage,0.3300551724137931,0.330
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,OPS,0.7668275862068965,0.767
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Bat Speed,72.1048275862069,72.1 mph
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Sweet Spot %,34.87172413793103,34.9%
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Barrel %,9.895862068965517,9.9%
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Hard-Hit %,43.25793103448276,43.3%
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Best Speed,100.96674516043448,101 mph
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Hyper Speed,94.86492489734482,94.9 mph
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Whiff %,23.828275862068967,23.8%
+2025,99,MLB Qualified Hitter Average,MLB Qualified Hitter Average,MLB Average,MLB Average,Swing %,47.37448275862069,47.4%
